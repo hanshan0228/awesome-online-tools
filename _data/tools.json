@@ -2283,6 +2283,14 @@
     "featured": false
   },
   {
+    "name": "Diesel Heater Calculator",
+    "url": "https://testedreport.com/tools/diesel-heater-calculator",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Size a 2, 5 or 8kW diesel heater and estimate fuel use per night and 12V battery needs.",
+    "featured": false
+  },
+  {
     "name": "BeamChart",
     "url": "https://beamchart.com/",
     "description": "Free AISC steel beam size charts with dimensions, weights and section properties for W, I-beam and H-pile shapes, imperial and metric.",
