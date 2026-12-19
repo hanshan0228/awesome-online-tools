@@ -651,6 +651,14 @@
     "url": "https://egtool.net/"
   },
   {
+    "name": "UPS Runtime Calculator",
+    "url": "https://testedreport.com/tools/ups-runtime-calculator",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Estimate UPS runtime by load watts across 600VA to 3000VA lead-acid units versus LiFePO4 backup, with device presets.",
+    "featured": false
+  },
+  {
     "category": "AI Tools",
     "description": "Free AI tool discovery platform. Browse AI tools by category, tag and use case, with editor-reviewed listings, accurate category fit and no paywall.",
     "featured": false,
