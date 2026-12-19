@@ -595,6 +595,14 @@
     "featured": false
   },
   {
+    "name": "GenerateAReceipt",
+    "url": "https://generateareceipt.com/",
+    "category": "Finance Tools",
+    "pricing": "Freemium",
+    "description": "Free receipt maker with 37 templates for rent, cash, restaurant and contractor payments; no signup, browser-local editing, automatic tax and tip totals.",
+    "featured": false
+  },
+  {
     "name": "CRS Estimator",
     "url": "https://crsestimator.com",
     "description": "A free Canada Express Entry CRS calculator using the current points grid, with draw history and score improvement guidance.",
