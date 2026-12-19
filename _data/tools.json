@@ -1159,6 +1159,14 @@
     "url": "https://percentease.com/en/"
   },
   {
+    "name": "NAS RAID Calculator",
+    "url": "https://testedreport.com/tools/nas-raid-calculator",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Visual two to eight bay planner showing RAID and ZFS RAIDZ usable space in TB and TiB.",
+    "featured": false
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser toolbox for PDF and image tasks, writing, unit conversion, JSON formatting and developer utilities.",
     "featured": false,
