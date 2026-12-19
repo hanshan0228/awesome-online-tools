@@ -1690,6 +1690,14 @@
     "url": "https://glpkit.com/"
   },
   {
+    "name": "Lawn Slope Calculator",
+    "url": "https://testedreport.com/tools/lawn-slope-calculator",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Convert lawn slope between degrees and percent grade and match robot mowers by their rated slope limits.",
+    "featured": false
+  },
+  {
     "category": "Travel Tools",
     "description": "Check drive times between Costa Rica destinations like La Fortuna, Monteverde and Manuel Antonio, plus both international airports.",
     "featured": false,
